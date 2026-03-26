@@ -71,7 +71,6 @@ function App() {
         {!user && currentPage === 'login' && <LoginPage onLoginSuccess={() => setCurrentPage('calculator')} />}
         {currentPage === 'calculator' && <Calculator />}
         {user && currentPage === 'admin' && <AdminPanel />}
-        {currentPage === 'calculator' && !user && <Calculator />}
       </main>
     </div>
   )

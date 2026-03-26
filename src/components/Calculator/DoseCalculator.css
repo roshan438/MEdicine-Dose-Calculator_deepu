@@ -1,0 +1,291 @@
+.dose-calculator {
+  background: white;
+  border-radius: 8px;
+  padding: 2rem;
+}
+
+.calculator-header {
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #667eea;
+}
+
+.calculator-header h2 {
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.frequency {
+  color: #666;
+  font-size: 0.95rem;
+  font-style: italic;
+  margin: 0;
+}
+
+.calculator-form {
+  background: #f9f9f9;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 0.5rem;
+  color: #555;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group select {
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.calculator-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.calculate-btn {
+  flex: 1;
+  padding: 0.75rem 1.5rem;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+.calculate-btn:hover {
+  background: #5568d3;
+}
+
+.reset-btn {
+  flex: 1;
+  padding: 0.75rem 1.5rem;
+  background: #e0e0e0;
+  color: #333;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+.reset-btn:hover {
+  background: #d0d0d0;
+}
+
+.result-section {
+  background: #f0f7ff;
+  border: 2px solid #667eea;
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.result-section h3 {
+  color: #667eea;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+}
+
+.calculation-steps {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-left: 5px solid #667eea;
+}
+
+.step {
+  margin-bottom: 1.2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.step:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.step h4 {
+  color: #333;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.step p {
+  margin: 0.5rem 0;
+  color: #555;
+  line-height: 1.6;
+}
+
+.frequency-note {
+  background: #e3f2fd;
+  padding: 0.5rem 0.75rem;
+  border-radius: 4px;
+  color: #1565c0 !important;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.calculated-dose {
+  background: #fffacd;
+  padding: 0.5rem 0.75rem;
+  border-radius: 4px;
+  color: #666 !important;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.calculated-dose strong {
+  color: #ff6b35;
+  font-size: 1.1rem;
+}
+
+.dose-amount {
+  color: #27ae60 !important;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.result-card {
+  background: white;
+  padding: 1rem;
+  border-radius: 4px;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid #667eea;
+}
+
+.result-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.result-item:last-child {
+  border-bottom: none;
+}
+
+.result-item.main-result {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 1rem;
+  border-radius: 4px;
+  border-bottom: none !important;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.result-item.main-result .label {
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 600;
+}
+
+.result-item.main-result .value {
+  color: white;
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+
+.result-item .label {
+  color: #555;
+  font-weight: 600;
+}
+
+.result-item .value {
+  color: #667eea;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.warning-section {
+  background: #fff3cd;
+  padding: 1rem;
+  border-left: 4px solid #ff9800;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.warning-section h4 {
+  color: #d39e00;
+  margin-bottom: 0.5rem;
+}
+
+.warning-section p {
+  color: #856404;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.notes-section {
+  background: #e7f3ff;
+  padding: 1rem;
+  border-left: 4px solid #2196f3;
+  border-radius: 4px;
+}
+
+.notes-section h4 {
+  color: #1565c0;
+  margin-bottom: 0.5rem;
+}
+
+.notes-section p {
+  color: #0d47a1;
+  margin: 0;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .dose-calculator {
+    padding: 1rem;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .calculator-buttons {
+    flex-direction: column;
+  }
+
+  .result-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+}
